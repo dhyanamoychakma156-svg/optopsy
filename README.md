@@ -4,7 +4,7 @@
 [![PyPI version](https://badge.fury.io/py/optopsy.svg)](https://badge.fury.io/py/optopsy)
 [![Python](https://img.shields.io/pypi/pyversions/optopsy)](https://pypi.org/project/optopsy/)
 
-
+ 
 
 <img src="docs/assets/logo.png" alt="Optopsy" width="150">
 
